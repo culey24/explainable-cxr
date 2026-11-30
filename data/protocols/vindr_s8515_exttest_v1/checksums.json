@@ -1,0 +1,11 @@
+{
+  "README.md": "e45f20c445aa342c3a9fcf0f0ef9e58e75453dff0577c32db67a9320b2905363",
+  "external_test_manifest.csv": "1400f7399dc7b685bd72bf88c474b9b33794270bd0302dd5ccc81d6979ee655d",
+  "external_test_metadata.json": "02cbac2b587a0dbdda09f26929d8e9c0c915c6da1396b13248f2c7b0c951cedc",
+  "split_assignments.csv": "e0ad83462b37b68bb62a227d7602a4a89a2675271b6191c076a9a9e36cfaef3e",
+  "split_metadata.json": "17cbe0518014a1bfdcb60d3db568990ea24afd58820a006e517228339651e398",
+  "split_summary.csv": "50eb3a1c3b585202fe67c13a2c8a4a57aa94664f43015f3a433e98173084a8bc",
+  "train_manifest.csv": "f9ec0ad42ac2a36856baff189264ccc39f14c4b720cbb42ef5d7c7f018486e31",
+  "val_manifest.csv": "9521367c0795b8d8f58ee9142867828cf03715c98bb7b2703bd912bd0aa825d6",
+  "validation_ids.csv": "8b2b2ff80fb041bbb7f2071e5d7dcc7bda4e1c5f1278e71a2bc24d56e5339238"
+}

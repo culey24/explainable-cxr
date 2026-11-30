@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# VinDr-CXR files are not redistributed: download them with scripts/prepare_data.py.
+data/raw/*
+!data/raw/.gitkeep
+
+# Protocol manifests contain labels and are regenerated locally from the split IDs.
+data/protocols/*/train_manifest.csv
+data/protocols/*/val_manifest.csv
+data/protocols/*/external_test_manifest.csv
+
+data/processed/**
+!data/processed/.gitkeep
+data/interim/**
+!data/interim/.gitkeep
+
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.bmp
+data/**/*.tif
+data/**/*.tiff
+data/**/*.dcm
+data/**/*.npz
+data/**/*.npy
+data/**/*.zip
+data/**/*.7z
+data/**/*.tar
+data/**/*.gz
+*.dcm
+
+# Models / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Generated outputs
+outputs/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+

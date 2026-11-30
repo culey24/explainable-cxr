@@ -1,0 +1,6 @@
+model:
+  name: densenet121
+
+localization_loss:
+  enabled: true
+  lambda_loc: 1.0
